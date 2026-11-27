@@ -1,11 +1,21 @@
 {
-  "generated_at": "2026-11-26T07:55:00.502796",
+  "generated_at": "2026-11-27T07:56:05.745038",
   "tracking_history": {
     "난로연 남영점|남영역맛집": {
       "store_name": "난로연 남영점",
       "place_id": "1951454277",
       "keyword": "남영역맛집",
       "history": [
+        {
+          "date": "2026-11-27",
+          "weekday": "금",
+          "rank": null,
+          "blog_reviews": "0",
+          "visitor_reviews": "0",
+          "save_count": "0",
+          "score": 0,
+          "method": "unknown"
+        },
         {
           "date": "2026-11-26",
           "weekday": "목",
@@ -1690,16 +1700,6 @@
               }
             ]
           }
-        },
-        {
-          "date": "2026-08-28",
-          "weekday": "금",
-          "rank": null,
-          "blog_reviews": "0",
-          "visitor_reviews": "0",
-          "save_count": "0",
-          "score": 0,
-          "method": "browser_exec"
         }
       ]
     }
