@@ -1,11 +1,74 @@
 {
-  "generated_at": "2026-12-04T00:48:46.058344",
+  "generated_at": "2026-12-05T07:15:40.237247",
   "tracking_history": {
     "난로연 남영점|남영역맛집": {
       "store_name": "난로연 남영점",
       "place_id": "1951454277",
       "keyword": "남영역맛집",
       "history": [
+        {
+          "date": "2026-12-05",
+          "weekday": "토",
+          "rank": null,
+          "blog_reviews": "0",
+          "visitor_reviews": "0",
+          "save_count": "0",
+          "score": 0,
+          "method": "browser_exec",
+          "review_stats": {
+            "total": 3017,
+            "avg_rating": 4.92,
+            "themes": [
+              {
+                "code": "taste",
+                "label": "맛",
+                "count": 2303
+              },
+              {
+                "code": "total",
+                "label": "만족도",
+                "count": 1661
+              },
+              {
+                "code": "service",
+                "label": "서비스",
+                "count": 891
+              },
+              {
+                "code": "mood",
+                "label": "분위기",
+                "count": 479
+              },
+              {
+                "code": "purpose",
+                "label": "목적",
+                "count": 246
+              }
+            ],
+            "voted_keywords": [
+              {
+                "displayName": "음식이 맛있어요",
+                "count": 2816
+              },
+              {
+                "displayName": "고기 질이 좋아요",
+                "count": 2415
+              },
+              {
+                "displayName": "친절해요",
+                "count": 1216
+              },
+              {
+                "displayName": "인테리어가 멋져요",
+                "count": 1024
+              },
+              {
+                "displayName": "특별한 메뉴가 있어요",
+                "count": 849
+              }
+            ]
+          }
+        },
         {
           "date": "2026-12-04",
           "weekday": "금",
@@ -1743,16 +1806,6 @@
               }
             ]
           }
-        },
-        {
-          "date": "2026-09-04",
-          "weekday": "금",
-          "rank": null,
-          "blog_reviews": "0",
-          "visitor_reviews": "0",
-          "save_count": "0",
-          "score": 0,
-          "method": "unknown"
         }
       ]
     }
