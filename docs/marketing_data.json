@@ -1,11 +1,74 @@
 {
-  "generated_at": "2026-12-24T05:45:42.209892",
+  "generated_at": "2026-12-25T05:35:59.209381",
   "tracking_history": {
     "난로연 남영점|남영역맛집": {
       "store_name": "난로연 남영점",
       "place_id": "1951454277",
       "keyword": "남영역맛집",
       "history": [
+        {
+          "date": "2026-12-25",
+          "weekday": "금",
+          "rank": null,
+          "blog_reviews": "0",
+          "visitor_reviews": "0",
+          "save_count": "0",
+          "score": 0,
+          "method": "browser_exec",
+          "review_stats": {
+            "total": 3138,
+            "avg_rating": 4.92,
+            "themes": [
+              {
+                "code": "taste",
+                "label": "맛",
+                "count": 2389
+              },
+              {
+                "code": "total",
+                "label": "만족도",
+                "count": 1729
+              },
+              {
+                "code": "service",
+                "label": "서비스",
+                "count": 916
+              },
+              {
+                "code": "mood",
+                "label": "분위기",
+                "count": 497
+              },
+              {
+                "code": "purpose",
+                "label": "목적",
+                "count": 257
+              }
+            ],
+            "voted_keywords": [
+              {
+                "displayName": "음식이 맛있어요",
+                "count": 2928
+              },
+              {
+                "displayName": "고기 질이 좋아요",
+                "count": 2514
+              },
+              {
+                "displayName": "친절해요",
+                "count": 1258
+              },
+              {
+                "displayName": "인테리어가 멋져요",
+                "count": 1070
+              },
+              {
+                "displayName": "특별한 메뉴가 있어요",
+                "count": 874
+              }
+            ]
+          }
+        },
         {
           "date": "2026-12-24",
           "weekday": "목",
@@ -2482,69 +2545,6 @@
               {
                 "displayName": "특별한 메뉴가 있어요",
                 "count": 743
-              }
-            ]
-          }
-        },
-        {
-          "date": "2026-09-25",
-          "weekday": "금",
-          "rank": 294,
-          "blog_reviews": "513",
-          "visitor_reviews": "2,579",
-          "save_count": "15,000+",
-          "score": "4.91",
-          "method": "browser_exec",
-          "review_stats": {
-            "total": 2579,
-            "avg_rating": 4.91,
-            "themes": [
-              {
-                "code": "taste",
-                "label": "맛",
-                "count": 1969
-              },
-              {
-                "code": "total",
-                "label": "만족도",
-                "count": 1446
-              },
-              {
-                "code": "service",
-                "label": "서비스",
-                "count": 784
-              },
-              {
-                "code": "mood",
-                "label": "분위기",
-                "count": 437
-              },
-              {
-                "code": "purpose",
-                "label": "목적",
-                "count": 228
-              }
-            ],
-            "voted_keywords": [
-              {
-                "displayName": "음식이 맛있어요",
-                "count": 2405
-              },
-              {
-                "displayName": "고기 질이 좋아요",
-                "count": 2046
-              },
-              {
-                "displayName": "친절해요",
-                "count": 1060
-              },
-              {
-                "displayName": "인테리어가 멋져요",
-                "count": 887
-              },
-              {
-                "displayName": "특별한 메뉴가 있어요",
-                "count": 742
               }
             ]
           }
